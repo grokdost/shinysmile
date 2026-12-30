@@ -1,0 +1,33 @@
+{
+  "file": "/workspace/render-batch-3/sites/shinysmile/index.html",
+  "title": "Shiny Smile Veneers™ | USA Website",
+  "wordCount": 2133,
+  "dashes": {
+    "total": 0,
+    "em": 0,
+    "en": 0,
+    "spacedHyphen": 0
+  },
+  "bannedCount": 0,
+  "bannedHits": [],
+  "missingFullStopCount": 32,
+  "missingFullStop": [
+    "<p>: ...Full set · both arches $570 · single arch $370",
+    "<p>: ...VeneerVibe review, November 2026",
+    "<p>: ...German co-polyester resin",
+    "<p>: ...Removable snap-on veneers",
+    "<p>: ...Custom snap-on fit, no glue"
+  ],
+  "prefixDupsCount": 0,
+  "prefixDups": [],
+  "missingImagesCount": 0,
+  "missingImages": [],
+  "maxSiblingOverlap": 5.1,
+  "maxOverlapSibling": "us-shinysmile",
+  "identicalSents": 7,
+  "identicalSamples": [
+    "shinysmileveneers: shiny smile veneers is a trademark of its owner",
+    "shinysmileveneers: advertising disclosure we may earn a commission when you buy through links on th",
+    "us-shinysmile: they need no drilling glue or enamel removal"
+  ]
+}
